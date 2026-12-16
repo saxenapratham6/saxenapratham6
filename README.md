@@ -1,9 +1,9 @@
-<h1 align="center">Pratham Saxena</h1>
-
-<p align="center">
-  <b>Forward Deployed AI Engineer @ Lyzr AI</b> · M.S. CS @ UIUC<br>
-  Building agent systems that turn messy enterprise documents into answers you can check.
-</p>
+<a href="https://portfolio-omega-lime-27.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img alt="Pratham Saxena, forward deployed AI engineer at Lyzr AI and M.S. CS at UIUC. I build AI that reads the fine print." src="./assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://portfolio-omega-lime-27.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2340D9?style=for-the-badge&logo=vercel&logoColor=white"></a>
