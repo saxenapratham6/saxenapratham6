@@ -1,117 +1,110 @@
-<a href="https://portfolio-omega-lime-27.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img alt="Pratham Saxena, forward deployed AI engineer. I build AI that reads the fine print." src="./assets/banner-light.svg" width="100%">
-  </picture>
-</a>
+<h1 align="center">Pratham Saxena</h1>
 
 <p align="center">
-  <a href="https://portfolio-omega-lime-27.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2340D9?style=flat-square&logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/prathamsaxena"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:saxenapratham6@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1a1917?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://medium.com/@saxenapratham"><img alt="Medium" src="https://img.shields.io/badge/Medium-1a1917?style=flat-square&logo=medium&logoColor=white"></a>
-  <a href="https://dev.to/pratham_saxena_070e43d77f"><img alt="DEV" src="https://img.shields.io/badge/DEV-1a1917?style=flat-square&logo=devdotto&logoColor=white"></a>
+  <b>Forward Deployed AI Engineer @ Lyzr AI</b> · M.S. CS @ UIUC<br>
+  Building agent systems that turn messy enterprise documents into answers you can check.
 </p>
 
-### About
-
-I'm a forward deployed engineer on the Applied AI team at [Lyzr AI](https://www.lyzr.ai). I sit with enterprise teams, find the document-heavy work that eats their week, and own the system end to end: scoping, agent design, the pipeline around the model, and deployment into the client's own cloud.
-
-How I build: code handles everything that should be repeatable and testable. Models make the judgment calls, return structured output, and get checked against a schema. Every answer ships with the quote and the page it came from, and anything uncertain goes to a person instead of being guessed.
-
-I'm also doing an M.S. in Computer Science at UIUC, where I research multilingual language models and interpretability.
-
-<table>
-  <tr><td><b>Building</b></td><td>Production agent systems for enterprise clients on Lyzr Studio, mostly lease and contract review with cited answers</td></tr>
-  <tr><td><b>Researching</b></td><td>Multilingual on-policy distillation, and whether RL-trained agents learn real rules or shortcuts</td></tr>
-  <tr><td><b>Studying</b></td><td>M.S. Computer Science at the University of Illinois Urbana-Champaign</td></tr>
-  <tr><td><b>Ask me about</b></td><td>Agent systems, document AI, RAG and evals, LLM fine-tuning, interpretability</td></tr>
-</table>
-
-### Experience
-
-**Full Stack AI Engineer, Applied AI** · Lyzr AI · <sub>Aug 2026 to now</sub><br>
-Forward deployed. I design, build and deploy production agent systems for enterprise clients on Lyzr Studio, mostly lease and contract review with cited answers. I also built monitoring for the models on the platform and an on-device meeting assistant for macOS.<br>
-<sub>`Lyzr Studio` `AWS Lambda` `Textract` `React` `Swift` `Claude`</sub>
-
-**Agentic AI Research Engineer** · Hinduja Global Solutions · <sub>May 2025 to Aug 2026</sub><br>
-Built a six-stage multi-agent pipeline for accounts payable invoices across 40+ enterprise integrations, RAG with hallucination checks, LoRA fine-tuning that cut inference latency about 35%, and a real-time voice AI handling 1,000+ concurrent presales sessions.<br>
-<sub>`LangGraph` `MCP` `RAG` `LoRA` `OWL 2` `SPARQL`</sub>
-
-<details>
-<summary><b>Earlier</b></summary>
-<br>
-
-**Generative AI Research Intern** · LiveAI Dream · <sub>Jun to Aug 2023</sub><br>
-Zero-label text classification with KeyClass and BERT on 50,000+ reviews. Tuning lifted accuracy 12% and F1 10%.<br>
-<sub>`BERT` `KeyClass` `PyTorch`</sub>
-
-**ML and AI Intern** · Apex Audio · <sub>May 2022 to Apr 2023</sub><br>
-TinyML face identification on a Raspberry Pi and audio models tuned for edge devices: 20% better recognition, 25 to 30% lower latency.<br>
-<sub>`TinyML` `TensorFlow` `Raspberry Pi`</sub>
-
-</details>
-
-### Research
-
-- **Multilingual on-policy distillation** · UIUC NLP · <sub>ongoing</sub><br>
-  Can several teachers, each strong in one language, make one small model better at all of them? Early experiments on Qwen2.5.
-- **Do agents learn rules or shortcuts?** · AI Interpretability @ Illinois · <sub>ongoing</sub><br>
-  A project I lead: train agents with reward in a traffic sandbox, then use probes and activation patching to see if they learned the actual rule.
-
-### Selected projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>VisionGuide</b><br>
-      <sub>React Native · FastAPI · Gemini</sub><br><br>
-      A multimodal assistant for people who are blind or have low vision. Audio answers in under a second, 20+ concurrent sessions, tested on 50+ safety scenarios.
-    </td>
-    <td width="50%" valign="top">
-      <b>Cricket ball tracking</b><br>
-      <sub>Computer vision · 3D</sub><br><br>
-      Tracks the ball in match video and rebuilds its path in 3D, so a coach can see where a bowler is strong and where they slip.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Check on Me!</b><br>
-      <sub>Flutter · Firebase</sub><br><br>
-      A mobile safety app with SMS two-factor sign-in. I compared Firebase Phone Auth and Plivo for the verification flow.
-    </td>
-    <td width="50%" valign="top">
-      <b>AI detective</b> <sub>in progress</sub><br>
-      <sub>Computer vision</sub><br><br>
-      Computer vision on scene photos, aimed at the likely point of entry and the small clues hiding in clutter.
-    </td>
-  </tr>
-</table>
-
-### Toolkit
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,pytorch,react,nextjs,fastapi,swift,flutter,aws,terraform,docker,firebase,git,linux&theme=dark&perline=14">
-    <img alt="Python, TypeScript, PyTorch, React, Next.js, FastAPI, Swift, Flutter, AWS, Terraform, Docker, Firebase, Git, Linux" src="https://skillicons.dev/icons?i=python,ts,pytorch,react,nextjs,fastapi,swift,flutter,aws,terraform,docker,firebase,git,linux&theme=light&perline=14">
-  </picture>
+<p align="center">
+  <a href="https://portfolio-omega-lime-27.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2340D9?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/prathamsaxena"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:saxenapratham6@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://medium.com/@saxenapratham"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
+  <a href="https://dev.to/pratham_saxena_070e43d77f"><img alt="DEV" src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
 </p>
-
-<table>
-  <tr><td><b>Agents</b></td><td>LangGraph, LangChain, CrewAI, MCP, tool calling, structured outputs, model routing</td></tr>
-  <tr><td><b>ML</b></td><td>PyTorch, Hugging Face, LoRA and QLoRA, distillation, GRPO, computer vision</td></tr>
-  <tr><td><b>Documents</b></td><td>AWS Textract, OCR pipelines, extraction with citations and confidence scores</td></tr>
-  <tr><td><b>Systems</b></td><td>Python, TypeScript, Swift, React, Next.js, FastAPI, AWS, Terraform, Docker</td></tr>
-</table>
-
-### Education
-
-- **University of Illinois Urbana-Champaign** · M.S. Computer Science · <sub>expected 2028</sub>
-- **San José State University** · B.S. Computer Engineering, magna cum laude · <sub>2026</sub>
 
 ---
 
+### Hi there 👋
+
+I'm an AI engineer who likes the unglamorous middle of AI products: the OCR, the routing, the schema checks and the evals that turn a model's guess into something a business can trust.
+
+**Right now** I'm a forward deployed engineer on the **Applied AI** team at Lyzr AI. I work directly with enterprise clients to scope, build and ship production agent systems on Lyzr Studio, mostly document-heavy review work where every answer comes back with the quote and page behind it.
+
+**Before that** I spent over a year at **Hinduja Global Solutions** building multi-agent systems: an accounts payable pipeline across 40+ enterprise integrations, RAG with hallucination checks, LoRA fine-tuning that cut inference latency about 35%, and a voice AI handling 1,000+ concurrent sessions. Earlier I did NLP research at LiveAI Dream and edge ML at Apex Audio.
+
+**On the side** I'm doing an M.S. in Computer Science at **UIUC**, after a B.S. in Computer Engineering at San José State.
+
+- 🔭 Shipping cited, auditable document AI for enterprise teams
+- 🔬 Researching multilingual distillation and whether RL-trained agents learn real rules
+- 💬 Ask me about agent design, RAG, document pipelines and LLM fine-tuning
+- 📫 Reach me at **[saxenapratham6@gmail.com](mailto:saxenapratham6@gmail.com)**
+
+---
+
+### Tech I work with
+
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"> <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"></td>
+  </tr>
+  <tr>
+    <td><b>LLMs & agents</b></td>
+    <td><img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"> <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"> <img alt="CrewAI" src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white"> <img alt="AutoGen" src="https://img.shields.io/badge/AutoGen-5C2D91?style=flat-square"> <img alt="MCP" src="https://img.shields.io/badge/MCP-1A1A1A?style=flat-square&logo=modelcontextprotocol&logoColor=white"> <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"> <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"> <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></td>
+  </tr>
+  <tr>
+    <td><b>ML & vision</b></td>
+    <td><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="LoRA & QLoRA" src="https://img.shields.io/badge/LoRA%20%26%20QLoRA-2340D9?style=flat-square"> <img alt="TinyML" src="https://img.shields.io/badge/TinyML-2340D9?style=flat-square"></td>
+  </tr>
+  <tr>
+    <td><b>Retrieval & data</b></td>
+    <td><img alt="Pinecone" src="https://img.shields.io/badge/Pinecone-000000?style=flat-square"> <img alt="FAISS" src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white"> <img alt="Chroma" src="https://img.shields.io/badge/Chroma-FF6446?style=flat-square"> <img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img alt="Redis" src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white"> <img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white"></td>
+  </tr>
+  <tr>
+    <td><b>Cloud & infra</b></td>
+    <td><img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"> <img alt="Lambda" src="https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"> <img alt="Textract" src="https://img.shields.io/badge/Textract-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"> <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square"> <img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"> <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"> <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"> <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"></td>
+  </tr>
+  <tr>
+    <td><b>Apps & web</b></td>
+    <td><img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"> <img alt="React Native" src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=white"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"></td>
+  </tr>
+</table>
+
+---
+
+### Selected work
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **Document review agents** | Production agent systems for enterprise clients that review leases and contracts and cite the page behind every answer | Lyzr Studio · AWS Lambda · Textract · Claude |
+| **Model health monitoring** | Monitoring for the models running on Lyzr Studio | Terraform · Lambda · DynamoDB |
+| **On-device meeting assistant** | A macOS meeting assistant that runs locally | Swift |
+| **Multi-agent invoice pipeline** | Six-stage accounts payable pipeline with OCR, reconciliation and routing across 40+ integrations | LangGraph · MCP · RAG |
+| **VisionGuide** | Multimodal assistant for people who are blind or have low vision, with sub-second audio answers | React Native · FastAPI · Gemini |
+| **Cricket ball tracking** | Tracks the ball in match video and rebuilds its path in 3D for coaching | Python · OpenCV |
+| **Check on Me!** | Mobile safety app with SMS two-factor sign-in | Flutter · Firebase |
+
+More write-ups and diagrams live on my **[portfolio](https://portfolio-omega-lime-27.vercel.app/)**.
+
+---
+
+### Research
+
+| Project | Where | The question |
+| --- | --- | --- |
+| **Multilingual on-policy distillation** | UIUC NLP | Can several teachers, each strong in one language, make one small model better at all of them? |
+| **Rules or shortcuts?** | AI Interpretability @ Illinois (I lead it) | Do agents trained with reward learn the actual rule? Tested with probes and activation patching. |
+
+---
+
+### GitHub activity
+
 <p align="center">
-  <sub>Working on a hard document problem, an agent system, or interpretability? <a href="mailto:saxenapratham6@gmail.com">I'd like to hear about it.</a></sub><br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saxenapratham6/saxenapratham6/output/github-snake-dark.svg">
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/saxenapratham6/saxenapratham6/output/github-snake.svg">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saxenapratham6&theme=github_dark">
+    <img alt="Profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saxenapratham6&theme=github">
+  </picture>
+</p>
+
+<p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=saxenapratham6&label=Profile%20views&color=2340d9&style=flat-square">
 </p>
+
