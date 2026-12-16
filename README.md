@@ -9,7 +9,7 @@
   <a href="https://portfolio-omega-lime-27.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2340D9?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/pratham-saxena-b32594208/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:saxenapratham6@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://medium.com/@saxenapratham"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
+  <a href="https://medium.com/@saxenapratham6"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
   <a href="https://dev.to/pratham_saxena_070e43d77f"><img alt="DEV" src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
 </p>
 
