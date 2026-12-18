@@ -75,7 +75,29 @@ I'm an AI engineer who likes the unglamorous middle of AI products: the OCR, the
 | **Cricket ball tracking** | Tracks the ball in match video and rebuilds its path in 3D for coaching | Python · OpenCV |
 | **Check on Me!** | Mobile safety app with SMS two-factor sign-in | Flutter · Firebase |
 
-More write-ups and diagrams live on my **[portfolio](https://portfolio-omega-lime-27.vercel.app/)**.
+More write-ups and diagrams live on my **[portfolio](https://portfolio-omega-lime-27.vercel.app/)** and its **[blog](https://portfolio-omega-lime-27.vercel.app/blog)**.
+
+---
+
+### Open source
+
+Side projects and open-source work. Each repo has a demo GIF and a README that shows how it works.
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[relay](https://github.com/saxenapratham6/nodeChatApp)** | A small Claude agent harness you can read in one sitting. Plans, calls tools, asks before it writes or runs anything, and streams every step to a shared web console | Node.js · Socket.IO · Claude |
+| **[test-report-mcp](https://github.com/saxenapratham6/test-report-mcp)** | MCP server that reads JUnit XML like an engineer: failures grouped by cause, what's new since the last green run, which tests are flaky | TypeScript · MCP |
+| **[ClauseCite](https://github.com/saxenapratham6/clausecite)** | Public benchmark for contract clause extraction where every quote and page number is checked against the contract text | Python · CUAD |
+| **[Claim-check RAG](https://github.com/saxenapratham6/GenerativeAIExamples/tree/main/community/claim-check-rag)** | RAG that checks each claim in its answer against the passage it cites, then rewrites the answer with only what holds up | Python · NVIDIA NIM |
+| **[LegalLens](https://github.com/saxenapratham6/legalLens)** | Upload a lease or contract, get plain-English summaries, risk flags and cited answers. Built with my team at the SJSU NVIDIA Hackathon | FastAPI · Next.js · Nemotron |
+| **[Transit voice agent API](https://github.com/saxenapratham6/MBTA-Boston-IVR-FastAPI)** | Tool backend for an AI phone agent: knows the caller, fixes their transit card, reads live MBTA arrivals in sentences made to be spoken | FastAPI · MBTA V3 API |
+| **[Senior Dev Mentor](https://github.com/saxenapratham6/senior-dev-mentor)** | VS Code extension that teaches instead of writing your code. The guardrails are code, not a prompt | TypeScript · VS Code · Claude / Ollama |
+| **[NexusAI](https://github.com/saxenapratham6/NexusAI)** | Real-time video analytics that turns detections into events: loitering, a bag left alone, a crowd forming | YOLOv8 · Django Channels · Vue |
+| **[FaceID Studio](https://github.com/saxenapratham6/FaceID-Demo)** | Enroll a face, store its 512-d embedding, identify people live from a webcam | FastAPI · FaceNet · SQLite |
+| **[Orbit](https://github.com/saxenapratham6/orbit)** | Floating macOS widget: file conversion, a Touch ID key vault, AI reminders and job-application autofill | Swift |
+| **[MoodMix](https://github.com/saxenapratham6/MoodMix)** | Mood-based, smoothly mixed queues from your own Spotify playlists, on Mac and iPhone | Swift · Spotify |
+| **[Weather Station](https://github.com/saxenapratham6/WeatherStation)** | Raspberry Pi weather station that forecasts from a barometer and sends alerts that matter | Python · Raspberry Pi |
+| **[UltimateTicTacToe.io](https://github.com/saxenapratham6/UltimateTicTacToe.io)** | Online two-player Ultimate Tic-Tac-Toe with a server that enforces the rules | Unity · C# |
 
 ---
 
